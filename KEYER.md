@@ -1,3 +1,7 @@
+Oto kompletny, spójny plik dokumentacji trybu **KEYER** z uwzględnieniem pracy z transceiverem — gotowy do użycia (README / manual / PDF):
+
+---
+
 # MorseLAB – KEYER
 
 ---
@@ -12,7 +16,8 @@ Działa jak interaktywny terminal nadawczy:
 
 * odbiera sygnały od operatora,
 * wyświetla je jako tekst na ekranie,
-* opcjonalnie zapisuje je do logu.
+* opcjonalnie zapisuje je do logu,
+* może sterować zewnętrznym transceiverem.
 
 Tryb dostępny jest w menu `KEYER`.
 
@@ -45,6 +50,39 @@ Operator nadaje Morse’a → urządzenie pokazuje tekst w czasie rzeczywistym.
 
 ---
 
+### Współpraca z transceiverem (TRX)
+
+Tryb **KEYER** umożliwia bezpośrednią współpracę z zewnętrznym transceiverem.
+
+#### Podłączenie
+
+* transceiver należy podłączyć do złącza **TRX** w urządzeniu **MorseLAB**,
+* MorseLAB generuje sygnał kluczowania (KEY).
+
+#### Konfiguracja transceivera
+
+Aby zapewnić poprawne działanie:
+
+* w transceiverze należy **wyłączyć wewnętrzny keyer** (`KEYER OFF`),
+* radio powinno pracować w trybie **straight key**.
+
+👉 MorseLAB pełni wtedy funkcję keyera.
+
+---
+
+### Praca QSO
+
+W tym trybie możliwe jest prowadzenie łączności (**QSO**) przez radio:
+
+Operator może:
+
+* nadawać ręcznie z manipulatora,
+* korzystać z podglądu tekstu na żywo,
+* zmieniać prędkość (**WPM**) w trakcie nadawania,
+* korzystać z makr.
+
+---
+
 ### Prosigny
 
 Obsługiwane są prosigny:
@@ -65,7 +103,7 @@ Wyświetlane i zapisywane są w formie czytelnej (np. `<AR>`).
 
 * zmiana prędkości nadawania,
 * natychmiastowe zastosowanie nowych ustawień,
-* widoczne oznaczenie trybu regulacji.
+* widoczny tryb regulacji.
 
 **Zakres:**
 
@@ -74,14 +112,36 @@ Wyświetlane i zapisywane są w formie czytelnej (np. `<AR>`).
 
 ---
 
+### Regulacja podczas QSO
+
+* działa natychmiast,
+* nie przerywa nadawania,
+* umożliwia dopasowanie do korespondenta.
+
+---
+
+### Makra
+
+Możliwe jest korzystanie z gotowych komunikatów:
+
+* ładowane z pliku konfiguracyjnego,
+* każda linia to osobne makro,
+* przydatne do:
+
+  * CQ
+  * raportów
+  * zakończeń (73)
+
+---
+
 ### Logowanie
 
 Mechanizm logu:
 
-* tekst jest zapisywany w blokach,
+* tekst zapisywany w blokach,
 * nadmiarowe spacje są pomijane,
-* zapis następuje po kilku sekundach bezczynności,
-* zapis następuje również przy wyjściu z trybu.
+* zapis po kilku sekundach bezczynności,
+* zapis przy wyjściu z trybu.
 
 ---
 
@@ -109,23 +169,17 @@ Długie naciśnięcie na pozycji **KEYER** w menu:
 
 ---
 
-### Makra
-
-Możliwe jest korzystanie z gotowych komunikatów (makr), które:
-
-* są ładowane z pliku konfiguracyjnego,
-* każda linia stanowi osobny komunikat.
-
----
-
 ### Podsumowanie
 
-Tryb **KEYER** służy do:
+Tryb **KEYER** umożliwia:
 
-* ręcznego nadawania Morse’a,
-* podglądu tekstu na żywo,
-* regulacji prędkości,
-* opcjonalnego zapisywania nadawanych treści.
+* ręczne nadawanie Morse’a,
+* pracę z transceiverem (TRX),
+* prowadzenie QSO,
+* podgląd tekstu na żywo,
+* korzystanie z makr,
+* regulację prędkości w czasie rzeczywistym,
+* logowanie transmisji.
 
 ---
 
@@ -135,13 +189,12 @@ Tryb **KEYER** służy do:
 
 The **KEYER** mode in **MorseLAB** allows manual Morse code transmission using a paddle/key.
 
-It works as an interactive transmit terminal:
+It acts as an interactive transmit terminal:
 
 * receives operator input,
 * displays it as text,
-* optionally logs it.
-
-Available in the `KEYER` menu.
+* optionally logs it,
+* can control an external transceiver.
 
 ---
 
@@ -150,11 +203,11 @@ Available in the `KEYER` menu.
 When entering **KEYER**:
 
 * the screen is cleared,
-* the cursor is initialized,
+* cursor is initialized,
 * current **WPM** is displayed,
-* continuous input is started.
+* continuous input starts.
 
-**Short button press** – exit to menu.
+**Short press** – exit to menu.
 
 ---
 
@@ -162,95 +215,111 @@ When entering **KEYER**:
 
 The device continuously:
 
-1. receives input from the key,
+1. reads paddle input,
 2. converts it to text,
 3. displays it,
-4. stores it temporarily,
-5. saves it after inactivity.
+4. buffers it,
+5. saves after inactivity.
 
-Operator sends Morse → device shows text in real time.
+---
+
+### Transceiver integration (TRX)
+
+#### Connection
+
+* connect radio to **TRX** port,
+* MorseLAB provides keying signal.
+
+#### Configuration
+
+* disable internal keyer (`KEYER OFF`),
+* use straight key mode.
+
+👉 MorseLAB becomes the keyer.
+
+---
+
+### QSO operation
+
+* real radio operation possible,
+* live decoded text,
+* adjustable speed during transmission,
+* macro support.
 
 ---
 
 ### Prosigns
 
-Supported prosigns:
+Supported:
 
-* `AR`
-* `SK`
-* `KN`
-* `AS`
-* `BK`
+* `AR`, `SK`, `KN`, `AS`, `BK`
 
-Displayed and logged in readable form (e.g. `<AR>`).
+Displayed as `<AR>` etc.
 
 ---
 
-### Speed adjustment
+### Speed control
 
-**Long button press** activates adjustment:
+**Long press**:
 
-* change transmission speed,
-* immediate effect,
-* visible adjustment mode.
+* adjust WPM,
+* instant effect,
+* visible mode.
 
-**Range:**
-
-* min: **3 WPM**
-* max: **50 WPM**
+Range: **3–50 WPM**
 
 ---
 
-### Logging
+### Speed during QSO
 
-* text is grouped into meaningful blocks,
-* duplicate spaces are avoided,
-* saved after a few seconds of inactivity,
-* saved when exiting.
-
----
-
-### Log preview
-
-Long press on **KEYER** in menu:
-
-* opens stored messages,
-* or shows info if no log is available.
-
----
-
-### Button behavior
-
-* **short press** – exit,
-* **long press** – adjust speed.
-
----
-
-### After exit
-
-* data is saved,
-* screen refreshed,
-* return to menu.
+* real-time change,
+* no interruption,
+* easy adaptation.
 
 ---
 
 ### Macros
 
-Predefined messages:
+* loaded from config file,
+* each line = message,
+* useful for CQ / reports / 73.
 
-* loaded from configuration file,
-* each line is a separate message.
+---
+
+### Logging
+
+* grouped text blocks,
+* no duplicate spaces,
+* saved after inactivity or exit.
+
+---
+
+### Log preview
+
+Long press on menu item:
+
+* shows stored logs or empty message.
+
+---
+
+### Button behavior
+
+* short – exit,
+* long – speed adjust.
 
 ---
 
 ### Summary
 
-The **KEYER** mode provides:
+KEYER mode provides:
 
-* manual Morse transmission,
-* real-time text preview,
-* speed control,
-* optional logging.
+* manual sending,
+* TRX operation,
+* QSO capability,
+* macros,
+* live preview,
+* logging,
+* real-time speed control.
 
 ---
 
@@ -258,120 +327,36 @@ The **KEYER** mode provides:
 
 ### Beschreibung
 
-Der **KEYER**-Modus im **MorseLAB** ermöglicht das manuelle Senden von Morsecode mit einer Taste/Paddle.
-
-Er funktioniert als interaktives Sendeterminal:
-
-* empfängt Eingaben vom Bediener,
-* zeigt sie als Text,
-* speichert sie optional.
+Der **KEYER-Modus** ermöglicht manuelles Senden von Morsecode sowie Betrieb mit Transceiver.
 
 ---
 
-### Einstieg
+### TRX Betrieb
 
-Beim Start von **KEYER**:
-
-* wird der Bildschirm gelöscht,
-* wird der Cursor gesetzt,
-* wird die aktuelle **WPM** angezeigt,
-* beginnt die kontinuierliche Eingabe.
-
-**Kurzer Tastendruck** – zurück ins Menü.
+* Anschluss an TRX-Port,
+* interner Keyer im Funkgerät **aus**,
+* MorseLAB übernimmt Tastung.
 
 ---
 
-### Manuelles Senden
+### Funktionen
 
-Das Gerät:
-
-1. empfängt Eingaben,
-2. wandelt sie in Text um,
-3. zeigt sie an,
-4. speichert sie vorübergehend,
-5. speichert sie nach Inaktivität.
-
----
-
-### Prosigns
-
-Unterstützt:
-
-* `AR`
-* `SK`
-* `KN`
-* `AS`
-* `BK`
-
-Anzeige als lesbarer Text (z. B. `<AR>`).
-
----
-
-### Geschwindigkeitsregelung
-
-**Langer Tastendruck**:
-
-* Änderung der Geschwindigkeit,
-* sofortige Wirkung,
-* sichtbarer Einstellmodus.
-
-**Bereich:**
-
-* min: **3 WPM**
-* max: **50 WPM**
-
----
-
-### Logging
-
-* Speicherung in Blöcken,
-* keine doppelten Leerzeichen,
-* Speicherung nach kurzer Pause,
-* Speicherung beim Verlassen.
-
----
-
-### Log-Anzeige
-
-Langer Druck im Menü:
-
-* zeigt gespeicherte Daten,
-* oder Hinweis bei fehlendem Log.
-
----
-
-### Tastersteuerung
-
-* **kurz** – verlassen,
-* **lang** – Geschwindigkeit einstellen.
-
----
-
-### Nach dem Verlassen
-
-* Daten werden gespeichert,
-* Anzeige wird aktualisiert,
-* Rückkehr ins Menü.
-
----
-
-### Makros
-
-Vordefinierte Nachrichten:
-
-* werden aus Konfigurationsdatei geladen,
-* jede Zeile = eine Nachricht.
+* manuelles Senden,
+* QSO möglich,
+* Live-Anzeige,
+* Makros,
+* Geschwindigkeitsregelung in Echtzeit,
+* Logging.
 
 ---
 
 ### Zusammenfassung
 
-Der **KEYER**-Modus bietet:
-
-* manuelles Senden,
-* Echtzeit-Anzeige,
-* Geschwindigkeitssteuerung,
-* optionales Logging.
+* vollständiger CW-Keyer,
+* Funkbetrieb,
+* flexible Steuerung,
+* komfortable Bedienung.
 
 ---
+
 
