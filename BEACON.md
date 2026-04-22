@@ -51,12 +51,7 @@ CQ CQ CQ CALL8SIGN TEST
 ### Prosigny
 
 Moduł BEACON obsługuje **prosigny**, takie jak:
-
-* `AR`
-* `SK`
-* `KN`
-* `AS`
-* `BK`
+&lt;AR&gt; &lt;SK&gt; &lt;KN&gt; &lt;AS&gt; &lt;BK&gt;
 
 Można je używać bezpośrednio w treści komunikatu.
 
@@ -119,12 +114,7 @@ CQ CQ CQ CALL8SIGN TEST
 ### Prosigns
 
 The BEACON module supports **prosigns**, such as:
-
-* `AR`
-* `SK`
-* `KN`
-* `AS`
-* `BK`
+&lt;AR&gt; &lt;SK&gt; &lt;KN&gt; &lt;AS&gt; &lt;BK&gt;
 
 They can be used directly in the message.
 
@@ -187,13 +177,7 @@ CQ CQ CQ CALL8SIGN TEST
 ### Prosigns
 
 Das BEACON-Modul unterstützt **Prosigns**, wie:
-
-* `AR`
-* `SK`
-* `KN`
-* `AS`
-* `BK`
-
+&lt;AR&gt; &lt;SK&gt; &lt;KN&gt; &lt;AS&gt; &lt;BK&gt;
 Diese können direkt im Text verwendet werden.
 
 ---
