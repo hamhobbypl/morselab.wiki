@@ -31,7 +31,7 @@ Różnice dotyczą wyłącznie konstrukcji sprzętowej audio oraz zastosowania.
 
 * mały wbudowany głośnik,
 * zoptymalizowany pod niskie zużycie energii,
-* inna charakterystyka wzmacniacza (bardziej oszczędna),
+* inna charakterystyka wzmacniacza,
 * kompaktowa obudowa.
 
 #### MorseLAB Standard
@@ -120,7 +120,7 @@ The only differences are in audio hardware and intended usage.
 
 * small built-in speaker,
 * optimized for low power consumption,
-* different amplifier tuning (power-efficient),
+* different amplifier tuning,
 * compact enclosure.
 
 #### MorseLAB Standard
