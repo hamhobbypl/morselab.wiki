@@ -1,7 +1,3 @@
-Oto kompletny, spójny plik dokumentacji trybu **KEYER** z uwzględnieniem pracy z transceiverem — gotowy do użycia (README / manual / PDF):
-
----
-
 # MorseLAB – KEYER
 
 ---
@@ -323,40 +319,186 @@ KEYER mode provides:
 
 ---
 
+Oto uzupełniona i spójna wersja niemieckiej sekcji – wyrównana poziomem szczegółowości do 🇵🇱 i 🇬🇧:
+
+---
+
 ## 🇩🇪 Deutsch
 
 ### Beschreibung
 
-Der **KEYER-Modus** ermöglicht manuelles Senden von Morsecode sowie Betrieb mit Transceiver.
+Der **KEYER-Modus** im Gerät **MorseLAB** ermöglicht das manuelle Senden von Morsecode mit einem Paddle bzw. Manipulator.
+
+Er funktioniert wie ein interaktives Sendeterminal:
+
+* empfängt Signale vom Operator,
+* wandelt sie in Text um,
+* zeigt sie in Echtzeit auf dem Display an,
+* kann sie optional protokollieren,
+* kann einen externen Transceiver steuern.
+
+Der Modus ist im Menü unter `KEYER` verfügbar.
 
 ---
 
-### TRX Betrieb
+### Einstieg in den Modus
 
-* Anschluss an TRX-Port,
-* interner Keyer im Funkgerät **aus**,
-* MorseLAB übernimmt Tastung.
+Beim Start des **KEYER-Modus**:
+
+* wird der Bildschirm gelöscht,
+* der Cursor initialisiert,
+* die aktuelle Geschwindigkeit (**WPM**) angezeigt,
+* die kontinuierliche Eingabe gestartet.
+
+**Kurzer Tastendruck** – Rückkehr ins Menü.
 
 ---
 
-### Funktionen
+### Funktionsweise beim Senden
 
-* manuelles Senden,
-* QSO möglich,
-* Live-Anzeige,
-* Makros,
-* Geschwindigkeitsregelung in Echtzeit,
-* Logging.
+Das Gerät arbeitet kontinuierlich:
+
+1. liest das Signal vom Manipulator,
+2. wandelt es in Textzeichen um,
+3. zeigt diese auf dem Display an,
+4. speichert sie im Log-Puffer,
+5. speichert die Zeile nach kurzer Inaktivität.
+
+Der Operator sendet Morsecode → MorseLAB zeigt den Text in Echtzeit an.
+
+---
+
+### Zusammenarbeit mit Transceiver (TRX)
+
+Der **KEYER-Modus** unterstützt den direkten Betrieb mit einem externen Transceiver.
+
+#### Anschluss
+
+* der Transceiver wird an den **TRX-Port** von **MorseLAB** angeschlossen,
+* MorseLAB erzeugt das Tastsignal (KEY).
+
+#### Konfiguration des Transceivers
+
+Für korrekten Betrieb:
+
+* interner Keyer im Funkgerät **deaktivieren** (`KEYER OFF`),
+* Funkgerät im Modus **Straight Key** betreiben.
+
+👉 MorseLAB übernimmt die Funktion des Keyers.
+
+---
+
+### QSO-Betrieb
+
+In diesem Modus ist echter Funkbetrieb (**QSO**) möglich:
+
+Der Operator kann:
+
+* manuell senden,
+* den dekodierten Text live verfolgen,
+* die Geschwindigkeit (**WPM**) während des Sendens ändern,
+* Makros verwenden.
+
+---
+
+### Prosignale
+
+Unterstützte Prosignale:
+
+* `AR`
+* `SK`
+* `KN`
+* `AS`
+* `BK`
+
+Anzeige und Speicherung in lesbarer Form, z. B. `<AR>`.
+
+---
+
+### Geschwindigkeitsregelung
+
+**Langer Tastendruck** aktiviert den Einstellmodus:
+
+* Anpassung der Sendegeschwindigkeit,
+* sofortige Übernahme,
+* sichtbarer Einstellmodus.
+
+**Bereich:**
+
+* Minimum: **3 WPM**
+* Maximum: **50 WPM**
+
+---
+
+### Anpassung während QSO
+
+* wirkt sofort,
+* unterbricht das Senden nicht,
+* ermöglicht Anpassung an den Funkpartner.
+
+---
+
+### Makros
+
+Vordefinierte Nachrichten können verwendet werden:
+
+* geladen aus einer Konfigurationsdatei,
+* jede Zeile entspricht einem Makro,
+* geeignet für:
+
+  * CQ-Rufe
+  * Rapporte
+  * Abschluss (z. B. 73)
+
+---
+
+### Logging
+
+Das Log-System:
+
+* speichert Text in Blöcken,
+* entfernt doppelte Leerzeichen,
+* speichert nach einigen Sekunden Inaktivität,
+* speichert beim Verlassen des Modus.
+
+---
+
+### Log-Anzeige
+
+Langer Tastendruck auf **KEYER** im Menü:
+
+* zeigt gespeicherte Einträge,
+* oder informiert über leeres Log.
+
+---
+
+### Tastensteuerung
+
+* **kurz drücken** – Modus verlassen,
+* **lang drücken** – Geschwindigkeit einstellen.
+
+---
+
+### Nach dem Verlassen
+
+* aktuelle Daten werden gespeichert,
+* Bildschirm wird aktualisiert,
+* Rückkehr zum Menü.
 
 ---
 
 ### Zusammenfassung
 
-* vollständiger CW-Keyer,
-* Funkbetrieb,
-* flexible Steuerung,
-* komfortable Bedienung.
+Der **KEYER-Modus** bietet:
 
----
+* manuelles Senden von Morsecode,
+* Betrieb mit Transceiver (TRX),
+* vollständige QSO-Unterstützung,
+* Live-Textanzeige,
+* Makros,
+* Echtzeit-Geschwindigkeitsregelung,
+* Logging der Übertragung.
+
+
 
 
