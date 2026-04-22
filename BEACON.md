@@ -178,6 +178,7 @@ CQ CQ CQ CALL8SIGN TEST
 
 Das BEACON-Modul unterstützt **Prosigns**, wie:
 &lt;AR&gt; &lt;SK&gt; &lt;KN&gt; &lt;AS&gt; &lt;BK&gt;
+
 Diese können direkt im Text verwendet werden.
 
 ---
