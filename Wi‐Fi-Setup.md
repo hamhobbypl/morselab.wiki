@@ -9,7 +9,7 @@
 Aby połączyć urządzenie **MorseLAB** z siecią Wi-Fi, należy dodać dane sieci do pliku:
 
 ```
-/config/networks.txt
+/configs/networks.txt
 ```
 
 na karcie SD.
@@ -56,7 +56,7 @@ https://youtu.be/IoOB65ZdCKU?si=sLnMqyNSv0Rg1Xtw
 To connect your **MorseLAB** device to Wi-Fi, you need to add your network credentials to the file:
 
 ```
-/config/networks.txt
+/configs/networks.txt
 ```
 
 on the SD card.
@@ -103,7 +103,7 @@ https://youtu.be/IoOB65ZdCKU?si=sLnMqyNSv0Rg1Xtw
 Um das **MorseLAB**-Gerät mit einem WLAN zu verbinden, müssen die Zugangsdaten in die Datei:
 
 ```
-/config/networks.txt
+/configs/networks.txt
 ```
 
 auf der SD-Karte eingetragen werden.
